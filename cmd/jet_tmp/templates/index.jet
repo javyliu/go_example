@@ -1,0 +1,13 @@
+{{ extends "./layouts/base.jet" }}
+<h1>a;sdkfasldkfjasdkfj</h1>
+{{ block title() }} wasdfasdfasdfasdf{{ end }}
+
+{{ block body() }}
+    <h2>Welcome, {{ name }}! sdfgsdfgsdfg</h2>
+    <p>This is the home page.</p>
+    <hr>
+    {{ vdata }}
+    {{ user.Name }}
+    {{ user.Age }}
+    {{ params }}
+{{ end }}

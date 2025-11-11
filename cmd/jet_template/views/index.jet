@@ -1,0 +1,4 @@
+{{ extends "layouts/base.jet" }}
+{{ block body() }}
+  <h2>Welcome, {{ .user }}</h2>
+{{ end }}

@@ -1,0 +1,16 @@
+<!-- templates/includes/sidebar.html -->
+{{define "sidebar"}}
+<aside style="float: right; width: 200px; background: #f0f0f0; padding: 1rem;">
+    <h3>侧边栏</h3>
+    <ul>
+        <li>链接 1</li>
+        <li>链接 2</li>
+        <li>链接 3</li>
+    </ul>
+    {{if .ShowAds}}
+    <div class="advertisement">
+        广告内容
+    </div>
+    {{end}}
+</aside>
+{{end}}

@@ -1,0 +1,5 @@
+{{ extends "layouts/base.jet" }}
+{{ block body() }}
+  <h2>About Page</h2>
+  <p>We build web apps with Gin + Jet.</p>
+{{ end }}

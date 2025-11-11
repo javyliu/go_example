@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{block "title" .}}默认标题{{end}}</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+
+    .header {
+      background: #333;
+      color: white;
+      padding: 1rem;
+    }
+
+    .content {
+      padding: 2rem;
+    }
+
+    .footer {
+      background: #f5f5f5;
+      padding: 1rem;
+      text-align: center;
+    }
+  </style>
+</head>
+
+<body>
+  <!-- 嵌入头部子模板 -->
+  {{template "header" .}}
+
+  <div class="content">
+    <!-- 主要内容区块 -->
+    {{block "content" .}}{{end}}
+   
+  </div>
+
+  <!-- 嵌入侧边栏子模板 -->
+  {{template "sidebar" .}}
+
+  <!-- 嵌入页脚子模板 -->
+  {{template "footer" .}}
+</body>
+
+</html>

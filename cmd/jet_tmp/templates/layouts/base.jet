@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>{{ yield title() }} </title>
+
+  <script type="module" src="https://cdn.jsdelivr.net/npm/@hotwired/turbo@latest/dist/turbo.es2017-esm.min.js"></script>
+  <link href="/assets/output.css" rel="stylesheet">
+
+</head>
+
+<body class="flex flex-col mx-auto h-screen container">
+  <header>
+    <div class="flex justify-center [&>a]:px-4 divide-x divide-solid divide-gray-500">
+      <a href="/">Home</a>
+      <a href="/about">About</a>
+      <a href="/users/javy">user javy</a>
+      <a href="/users/javy2">user javy2</a>
+      <a href="/test">test</a>
+    </div>
+    <hr>
+    {{ try }}
+      {{ yield header() content}}
+      <h1>base 中yield内部调用的内容</h1>
+      {{ end}}
+    {{catch err}}
+      <h3>没有定义header</h3>
+      {{ err }}
+    {{end}}
+
+  </header>
+  <main class="flex-1">
+    {{ yield body() }}
+  </main>
+
+
+  {{include "../commons/_footer"}}
+</body>
+
+</html>

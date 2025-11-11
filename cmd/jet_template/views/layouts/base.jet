@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>{{ .title }}</title>
+</head>
+<body>
+  <header>
+    <h1>My Jet Site</h1>
+    <a href="/">Home</a> | <a href="/about">About</a>
+  </header>
+
+  <main>
+    {{ block body()}}
+        Default Content
+    {{ end }}
+  </main>
+</body>
+</html>

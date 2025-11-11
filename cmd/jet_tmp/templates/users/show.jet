@@ -1,0 +1,17 @@
+
+{{extends "../layouts/base.jet"}}
+
+{{block title()}}Show User{{end}}
+{{block header() }}
+  <h2>这是在子模板中定义的header</h2>
+  {{yield content }}
+{{end}}
+
+{{block body()}}
+  <h1>Show User</h1>
+  <p>Name: {{user.Name}}</p>
+  <p>Age: {{user.Age}}</p>
+  <p>Addr: {{user.Addr}}</p>
+  <p>Email: {{user.Email}}</p>
+  <p>Current user: {{params}}</p>
+{{end}}

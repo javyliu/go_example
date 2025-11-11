@@ -1,0 +1,11 @@
+<footer class="flex flex-col justify-center items-center text-zinc-500 text-sm">
+
+  <div>
+    版本是 {{ version | upper }}
+    原码 {{ "<h1>i am h1</h1>" | raw}}
+  </div>
+
+  <p>&copy; 2023 My Website {{ user.Name}}</p> 
+
+
+</footer>

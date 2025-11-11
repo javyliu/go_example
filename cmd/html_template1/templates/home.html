@@ -1,0 +1,22 @@
+
+
+{{define "title"}}首页 - 我的网站{{end}}
+
+{{define "content"}}
+<h2>欢迎来到首页</h2>
+<p>这是首页的内容区域。</p>
+<ul>
+    {{range .Items}}
+    <li>{{.Name}} - {{.Price}}</li>
+    {{else}}
+    <li>暂无项目</li>
+    {{end}}
+</ul>
+
+<div>
+    <h3>最新消息</h3>
+    <p>{{.News}}</p>
+</div>
+{{end}}
+
+
